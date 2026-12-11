@@ -2,7 +2,7 @@
 
 ## 🏗️ Architecture Diagram
 
-![Architecture Diagram](./screenshots/.png)
+![Architecture Diagram](./screenshots/architecture-diagram.png)
 
 ---
 
